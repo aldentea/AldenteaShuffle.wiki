@@ -54,3 +54,5 @@ RANDOM.ORGのNumbers→SequencesからAdvanced Optionを開き、「enter-id-her
     ipetani/いぺ
     buttersjp/バターズ
     Yonsen/Yonsen
+
+シャッフルについての検証は、RANDOM.ORGの[List Randomizer](https://www.random.org/lists/?mode=advanced)を使うと便利です。
